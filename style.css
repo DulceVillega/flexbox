@@ -1,0 +1,184 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+}
+
+body{
+background:linear-gradient(180deg,#f6e6ff,#ffffff);
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 40px;
+background:#8e44ad;
+color:white;
+position:sticky;
+top:0;
+z-index:10;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ffb3ec;
+}
+
+
+/* HERO */
+
+.hero{
+position:relative;
+height:450px;
+background:url("https://picsum.photos/1200/600") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.overlay{
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(142,68,173,0.6);
+z-index:1;
+}
+
+.hero-text{
+position:relative;
+z-index:2;
+animation:aparecer 2s ease;
+}
+
+.hero-text h2{
+font-size:45px;
+}
+
+
+/* TITULO */
+
+.titulo{
+text-align:center;
+padding:50px;
+color:#8e44ad;
+}
+
+
+/* CARDS */
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:30px;
+padding:40px;
+}
+
+.card{
+width:260px;
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+transition:0.4s;
+animation:flotar 4s ease-in-out infinite;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+color:#8e44ad;
+}
+
+.card p{
+padding:0 15px 20px;
+font-size:14px;
+}
+
+/* HOVER */
+
+.card:hover{
+transform:scale(1.08) rotate(1deg);
+box-shadow:0 20px 30px rgba(0,0,0,0.3);
+}
+
+
+/* FOOTER */
+
+footer{
+background:#5e3370;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+
+/* ANIMACIONES */
+
+@keyframes flotar{
+
+0%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0);
+}
+
+}
+
+@keyframes aparecer{
+
+from{
+opacity:0;
+transform:translateY(40px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:10px;
+}
+
+.hero-text h2{
+font-size:32px;
+}
+
+.cards{
+flex-direction:column;
+align-items:center;
+}
+
+}
